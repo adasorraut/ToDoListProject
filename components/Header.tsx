@@ -3,9 +3,9 @@ import { StyleSheet, Text } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 interface Props {
-  title: string;
+  title?: string;
 }
-const Header = ({ title }: Props) => {
+const Header = ({ title = 'To-Do List' }: Props) => {
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
       <Text style={styles.title}>{title}</Text>

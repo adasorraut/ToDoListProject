@@ -40,8 +40,7 @@ const AppContent = () => {
 
   return (
     <View style={styles.container}>
-      <Header title="To-Do List" />
-
+      <Header />
       <FlatList
         data={tasks}
         renderItem={renderItem}
